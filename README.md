@@ -6,10 +6,10 @@
 
 ## 一句话启用
 
-把下面这句发给你的 Muse（把 `@你的账号` 换成你自己的 X 账号）：
+把下面这句发给你的 Muse 就行，账号、登录等需要你提供的信息，它会问你：
 
 ```text
-请打开 https://raw.githubusercontent.com/Alice-like-study/muse-x-auto-reply/main/SETUP.md ，按里面的说明从零帮我搭建并长期运行 X 评论自动答疑，我的 X 账号是 @你的账号；我授权你在我帖子下的评论、@我的提及、我回复下的追问范围内无需逐条确认直接自动回复，不要发私信和顶层帖。没登录 X 时引导我本人通过安全登录卡或浏览器页面登录，不要让我在聊天里发密码或验证码。
+请打开 https://raw.githubusercontent.com/Alice-like-study/muse-x-auto-reply/main/SETUP.md ，按说明从零搭建并长期运行我的 X 评论自动答疑，我授权你自动回复评论；需要账号、登录或其他信息时问我。
 ```
 
 ## 它会做什么
