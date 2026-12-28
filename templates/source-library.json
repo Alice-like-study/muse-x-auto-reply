@@ -1,0 +1,12 @@
+{
+  "account": "@your_handle",
+  "posts": [
+    {
+      "post_id": "",
+      "url": "",
+      "title_or_summary": "",
+      "covers": "这篇帖子能解答什么问题",
+      "published_at": ""
+    }
+  ]
+}

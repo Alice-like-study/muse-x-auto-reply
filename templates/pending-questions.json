@@ -1,0 +1,15 @@
+{
+  "next_number": 1,
+  "questions": [
+    {
+      "number": 1,
+      "asker": "",
+      "question": "",
+      "url": "",
+      "missing": "需要用户确认的事实",
+      "status": "waiting_user | resolved",
+      "user_answer": "",
+      "reply_url": ""
+    }
+  ]
+}

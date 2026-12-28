@@ -1,0 +1,18 @@
+{
+  "account": "@your_handle",
+  "entries": [
+    {
+      "parent_comment_id": "",
+      "parent_comment_url": "",
+      "asker": "",
+      "question_summary": "",
+      "reply_text": "",
+      "reply_id": "",
+      "reply_url": "",
+      "cited_post_url": "",
+      "stage": "prepared | submission_started | sent_verified | skipped",
+      "skip_reason": "",
+      "created_at": ""
+    }
+  ]
+}
